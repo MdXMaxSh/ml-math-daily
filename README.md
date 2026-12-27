@@ -18,7 +18,7 @@ I have a Master's degree with statistics and several years of experience in fina
 
 | No. | Topic | Finance question | Notebook |
 |---|---|---|---|
-| 001 | Linear algebra | Coming soon | |
+| 001 | Linear algebra | What did my portfolio earn today? (in progress) | [Notebook](01_linear_algebra/001_portfolio_return_dot_product.ipynb) |
 
 ## Run it yourself (Windows)
 
